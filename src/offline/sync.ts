@@ -1,3 +1,4 @@
+//sync.ts
 import { api } from "../api";
 import {
   getOutbox, clearOutbox, setMapping, getMapping,

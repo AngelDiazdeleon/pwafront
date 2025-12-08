@@ -1,3 +1,4 @@
+//db.ts
 import { openDB } from "idb";
 
 type DBSchema = {

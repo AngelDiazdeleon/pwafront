@@ -1,16 +1,17 @@
 :root {
-  --bg: #0f172a;
+  --bg: #8399ca;
   --surface: #1e293b;
-  --surface-alt: #334155;
-  --primary: #38bdf8;
-  --primary-hover: #0ea5e9;
+  --surface-alt: #ffffff;
+  --primary: #465755;
+  --primary-hover: #092231;
   --accent: #a78bfa;
   --danger: #ef4444;
   --text: #f1f5f9;
-  --muted: #94a3b8;
+  --muted: #000000;
   --radius: 10px;
   --shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
   --transition: 0.25s ease;
+  --cajatodo : #9BC1BC;
 }
 
 * {
@@ -19,7 +20,7 @@
 }
 
 body {
-  background: var(--bg);
+  background: linear-gradient(135deg, #468189 20%, #77ACA2 80%);
   color: var(--text);
   margin: 0;
   padding: 0;
@@ -30,7 +31,7 @@ body {
   max-width: 900px;
   margin: 2rem auto;
   padding: 1rem;
-  background: var(--surface);
+  background: var(--cajatodo);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
@@ -107,7 +108,7 @@ body {
   border: none;
   border-radius: var(--radius);
   padding: 0.7rem;
-  color: var(--text);
+  color: black;
   outline: none;
   resize: none;
 }
@@ -133,7 +134,7 @@ body {
   border: none;
   border-radius: var(--radius);
   padding: 0.6rem 1rem;
-  color: var(--text);
+  color: black;
   outline: none;
 }
 .search:focus {
@@ -146,7 +147,7 @@ body {
 }
 
 .chip {
-  background: var(--surface-alt);
+  background: black;
   border-radius: 20px;
   padding: 0.4rem 0.9rem;
   border: none;
@@ -193,7 +194,7 @@ body {
 }
 
 .status-select {
-  background: var(--surface);
+  background: var(--primary);
   border: 1px solid #475569;
   color: var(--text);
   border-radius: var(--radius);
@@ -207,7 +208,7 @@ body {
 .title {
   font-weight: 600;
   cursor: pointer;
-  color: var(--text);
+  color: black;
   transition: color var(--transition);
 }
 .title:hover {

@@ -1,5 +1,5 @@
 :root {
-  --primary: #1e40af; /* azul profesional */
+  --primary: #1c368a; /* azul profesional */
   --primary-hover: #1d4ed8;
   --text: #111827;
   --border: #d1d5db;
@@ -10,7 +10,7 @@
 
 body {
   margin: 0;
-  background: var(--bg);
+  background: linear-gradient(135deg, #468189 20%, #77ACA2 80%);
   font-family: "Inter", "Segoe UI", sans-serif;
   color: var(--text);
 }
